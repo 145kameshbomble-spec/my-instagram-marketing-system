@@ -32,10 +32,9 @@ otherwise.
 
 ## Commits
 
-- Primary author **must** be Sergey: every `git commit` needs
-  `--author="Sergey Bulaev <s@bulaev.org>"`. The harness defaults to the Claude
-  identity if you forget; verify with `git log -1 --format='%an <%ae>'` before
-  pushing.
+- This is an independent copy of `sergebulaev/instagram-skills`. Commit under your
+  own identity, never as the original author. Keep `LICENSE`, the author fields in
+  the manifests, and the existing history's authorship unchanged.
 - Co-author trailer (`Co-Authored-By: Claude ...`) is fine and welcomed.
 - Verify locally before push: build never breaks, no broken refs in `SKILL.md`,
   library smoke import passes.

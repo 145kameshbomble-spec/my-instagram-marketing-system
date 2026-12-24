@@ -27,6 +27,21 @@ Once installed, just ask Claude Code or Codex things like:
 
 The right skill activates automatically. Then you review and approve.
 
+## Install this copy
+
+This repository is an independent copy of [sergebulaev/instagram-skills](https://github.com/sergebulaev/instagram-skills) by Sergey Bulaev, used under the [MIT license](LICENSE). To install from this repository, use the steps in this section. The commands further down install the original.
+
+**Claude in the browser or Claude Desktop:** open **Plugins** in the sidebar, choose **Add** → **Add marketplace**, enter `145kameshbomble-spec/my-instagram-marketing-system`, then open the `instagram-skills` plugin and add it.
+
+**Claude Code (Windows, macOS, Linux):**
+
+```
+/plugin marketplace add 145kameshbomble-spec/my-instagram-marketing-system
+/plugin install instagram-skills@my-instagram-marketing-system
+```
+
+**No keys needed:** without API keys the skills only draft. They return text for you to copy into Instagram and publish nothing.
+
 ## Install
 
 Pick whichever way you use Claude Code or Codex:
